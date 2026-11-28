@@ -1,0 +1,14 @@
+interface:
+  display_name: 애니메이션 모션 디렉터
+  short_description: 쉬운 선택 질문으로 스타일을 정하고 모션 원칙을 설계·구현·검수에 적용합니다
+  default_prompt: $motion-principles-director로 원하는 모션 분위기를 함께 정하고, 장면에 맞는 타이밍과 움직임을
+    설계해줘.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
